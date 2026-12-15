@@ -1,3 +1,7 @@
+![License](https://img.shields.io/github/license/jianyema7/one-spreadsheet-formula)
+![Last commit](https://img.shields.io/github/last-commit/jianyema7/one-spreadsheet-formula)
+![Top language](https://img.shields.io/github/languages/top/jianyema7/one-spreadsheet-formula)
+
 # One formula that replaces my weekly pivot table
 
 One formula that turns a raw sales list into a ranked summary, replacing the pivot table I used to rebuild every week.
