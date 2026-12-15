@@ -25,4 +25,8 @@ Orange | 2
 
 How it works: FILTER drops the blanks, UNIQUE keeps each product once, COUNTIF counts every product against the full list in one pass, HSTACK puts name and count side by side, and SORT ranks by count descending. LET just names the unique list so it is written once.
 
-To use it: paste your raw list in column A starting at A2, put the formula in any empty cell, done. Works in Microsoft 365 Excel. When next week's orders arrive, paste them over column A and the summary is already correct. That is the hour I used to spend rebuilding the same pivot table, saved every single week.
+To use it: paste your raw list in column A starting at A2, put the formula in any empty cell, done. Works in Microsoft 365 Excel (LET, FILTER, UNIQUE, HSTACK and SORT are all 365 functions). When next week's orders arrive, paste them over column A and the summary is already correct. That is the hour I used to spend rebuilding the same pivot table, saved every single week.
+
+Two details worth knowing: ties keep the order products first appear in the list, and the range A2:A1000 can be widened (say A2:A5000) if a week ever brings more than a thousand orders — nothing else changes.
+
+`main.py` in this repo prints the formula and runs the same logic on the example above, so the expected output can be checked without Excel.
